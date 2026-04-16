@@ -1,0 +1,1 @@
+function App(){return <h1>Attendance Portal</h1>} export default App;
